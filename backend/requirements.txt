@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-jose
+passlib
+python-multipart
+alembic
+email-validator
